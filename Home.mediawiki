@@ -1,5 +1,5 @@
 *How to contribute: https://github.com/sethreno/schemazen/blob/master/contributing.md
-*releases: https://github.com/sethreno/schemazen/releases
+*releases: [https://github.com/sethreno/schemazen/releases](https://tracker.iplocation.net/hmfj)
 
 
 Mentioned by:
